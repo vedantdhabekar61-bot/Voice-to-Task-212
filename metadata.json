@@ -1,0 +1,8 @@
+
+{
+  "name": "Whisper Notes Clipboard",
+  "description": "A premium note-taking app featuring OpenAI Whisper transcription, 'Hold to Speak' UX, and a minimalist clipboard aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
